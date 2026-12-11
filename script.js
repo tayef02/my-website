@@ -45,3 +45,15 @@ document.getElementById('fs-form').addEventListener('submit', async function (e)
   btn.textContent = 'Send Message';
   btn.disabled    = false;
 });
+
+// ── Certificates: show all / show less ────────────────────────────────────
+const certToggle = document.querySelector('.cert-toggle');
+if (certToggle) {
+  const certGrid = document.querySelector('.cert-grid');
+  const label = certToggle.textContent;
+  certToggle.addEventListener('click', () => {
+    const open = certGrid.classList.toggle('show-all');
+    certToggle.setAttribute('aria-expanded', open);
+    certToggle.textContent = open ? 'Show less' : label;
+  });
+}

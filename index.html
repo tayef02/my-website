@@ -25,6 +25,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#problem-solving">Problem Solving</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -83,13 +84,21 @@
   <section id="skills" class="alt-bg">
     <div class="section-inner">
       <h2 class="section-title">Skills<span>.</span></h2>
-      <div class="skills-grid">
-        <div class="skill-card"><div class="skill-header"><div class="skill-left"><span class="skill-icon">&lt;/&gt;</span><span class="skill-name">Computer Literacy</span></div></div><p class="skill-tools">Supabase · PostgreSQL · SQL · C · C++ · Java · Python · PHP (basic) · Microsoft Office · Google Workspace · DBMS · OS</p></div>
-        <div class="skill-card"><div class="skill-header"><div class="skill-left"><span class="skill-icon">🤖</span><span class="skill-name">AI &amp; Automation</span></div></div><p class="skill-tools">n8n · Workflow automation · LLM APIs · REST API · WhatsApp API</p></div>
-        <div class="skill-card"><div class="skill-header"><div class="skill-left"><span class="skill-icon">📽</span><span class="skill-name">Presentation</span></div></div><p class="skill-tools">Microsoft PowerPoint · Google Slides</p></div>
-        <div class="skill-card"><div class="skill-header"><div class="skill-left"><span class="skill-icon">🔬</span><span class="skill-name">Research</span></div></div><p class="skill-tools">LLM evaluation · Problem solving · LaTeX / Overleaf</p></div>
-        <div class="skill-card"><div class="skill-header"><div class="skill-left"><span class="skill-icon">🤝</span><span class="skill-name">Interpersonal Skills</span></div></div><p class="skill-tools">Leadership · Teamwork · Communication · Event management</p></div>
-        <div class="skill-card"><div class="skill-header"><div class="skill-left"><span class="skill-icon">🌐</span><span class="skill-name">Language Proficiency</span></div></div><p class="skill-tools">Bangla (native) · English (intermediate)</p></div>
+      <div class="skills-cols">
+        <div class="skill-col">
+          <div class="skill-group"><div class="skill-group-title">Programming Languages</div><div class="chips"><span class="chip">C</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">PHP (basic)</span></div></div>
+          <div class="skill-group"><div class="skill-group-title">Core CS</div><div class="chips"><span class="chip">Data Structures &amp; Algorithms</span><span class="chip">OOP</span><span class="chip">DBMS</span><span class="chip">Operating Systems</span><span class="chip">Problem Solving</span></div></div>
+        </div>
+        <div class="skill-col">
+          <div class="skill-group"><div class="skill-group-title">AI &amp; Automation</div><div class="chips"><span class="chip">n8n</span><span class="chip">Workflow Automation</span><span class="chip">AI Agents</span><span class="chip">LLM APIs</span><span class="chip">REST API</span><span class="chip">WhatsApp API</span></div></div>
+          <div class="skill-group"><div class="skill-group-title">Databases</div><div class="chips"><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">SQL</span></div></div>
+          <div class="skill-group"><div class="skill-group-title">Research</div><div class="chips"><span class="chip">LLM Evaluation</span><span class="chip">LaTeX / Overleaf</span></div></div>
+        </div>
+        <div class="skill-col">
+          <div class="skill-group"><div class="skill-group-title">Tools &amp; Office</div><div class="chips"><span class="chip">Microsoft Office</span><span class="chip">Google Workspace</span><span class="chip">PowerPoint</span><span class="chip">Google Slides</span></div></div>
+          <div class="skill-group"><div class="skill-group-title">Interpersonal</div><div class="chips"><span class="chip">Leadership</span><span class="chip">Teamwork</span><span class="chip">Communication</span><span class="chip">Event Management</span></div></div>
+          <div class="skill-group"><div class="skill-group-title">Languages Spoken</div><div class="chips"><span class="chip">Bangla (native)</span><span class="chip">English (intermediate)</span></div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -113,46 +122,70 @@
   <section id="projects" class="alt-bg">
     <div class="section-inner">
       <h2 class="section-title">Projects<span>.</span></h2>
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#f3e8ff,#e9d5ff)"><img src="/assets/gen-z-crm.png" alt="Gen Z CRM" style="width:100%; height:100%; object-fit:cover; object-position:left top; border-radius:8px;"></div>
-          <div class="project-info">
-            <div class="project-title">Gen Z CRM</div>
-            <p class="project-desc">A WhatsApp marketing CRM for small businesses in Bangladesh: send campaigns, reply to customers with AI trained on your own documents, and track orders from the chat, all in one place.</p>
-            <div class="project-tags"><span class="tag">AI Automation</span><span class="tag">WhatsApp API</span><span class="tag">In Progress</span></div>
-          </div>
+      <p class="section-sub">Products and tools I have built</p>
+      <div class="proj-grid">
+        <div class="proj-card">
+          <div class="proj-head"><div class="proj-icon">💬</div><div><div class="proj-label">AI Product</div><div class="proj-title">Gen Z CRM</div></div></div>
+          <p class="proj-desc">A WhatsApp marketing CRM for small businesses in Bangladesh. Send campaigns, reply to customers with AI trained on your own documents, and track orders from the chat, all in one place.</p>
+          <div class="proj-tags">WhatsApp API · AI Agents · n8n · Supabase</div>
+          <div class="proj-foot"><span class="proj-status">In development</span></div>
         </div>
-        <div class="project-card">
-          <div class="project-thumb" style="background:linear-gradient(135deg,#fef3d0,#fde8a0)"> <img src="/assets/9fa23f0e-cb31-49cd-82ae-bd5b5bb63cb1.png" alt="Codeforces Tracker" style="width:100%; height:100%; object-fit:cover; border-radius:8px;"></div>
-          <div class="project-info">
-            <div class="project-title">Codeforces Tracker</div>
-            <p class="project-desc">An automation-powered analytics tool that tracks Codeforces users' activities including contests, problem-solving history, ratings, and performance insights.</p>
-            <div class="project-tags"><span class="tag">AI Automation</span><span class="tag">Vibe Coding</span><a href="https://codeforeces-tracker.lovable.app/" target="_blank" class="tag" style="text-decoration:none;background:rgba(245,166,35,0.2)">🔗 View</a></div>
-          </div>
+        <div class="proj-card">
+          <div class="proj-head"><div class="proj-icon">📊</div><div><div class="proj-label">Automation Tool</div><div class="proj-title">Programmer Tracker</div></div></div>
+          <p class="proj-desc">Tracks competitive programmers' ratings, solve counts and contest history on Codeforces and LeetCode, with performance insights in one dashboard.</p>
+          <div class="proj-tags">AI Automation · Codeforces API · Vibe Coding</div>
+          <div class="proj-foot"><a href="https://codeforeces-tracker.lovable.app/" target="_blank" rel="noopener" class="proj-link">Website ↗</a></div>
         </div>
-        
-<div class="project-card">
-  <!-- Image as thumbnail -->
-  <div class="project-thumb" style="background:linear-gradient(135deg,#e8f4fd,#cce8f9);">
-    <img src="/assets/images (7).jpg" alt="E-commerce Platform" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
-  </div>
-
-  <div class="project-info">
-    <div class="project-title">E-commerce Platform</div>
-    <p class="project-desc">A fully functional e-commerce website built using vibe coding techniques, integrating modern UI design and automated workflows.</p>
-    <div class="project-tags">
-      <span class="tag">Vibe Coding</span>
-      <a href="https://shop-bangla-pay.lovable.app/" target="_blank" class="tag" style="text-decoration:none;background:rgba(245,166,35,0.2)">🔗 View</a>
+        <div class="proj-card">
+          <div class="proj-head"><div class="proj-icon">🛒</div><div><div class="proj-label">Web Platform</div><div class="proj-title">Shop BD – E-commerce</div></div></div>
+          <p class="proj-desc">A fully functional e-commerce website with product listings, cart and checkout, built with vibe coding and automated workflows.</p>
+          <div class="proj-tags">Vibe Coding · Web Development</div>
+          <div class="proj-foot"><a href="https://shop-bangla-pay.lovable.app/" target="_blank" rel="noopener" class="proj-link">Website ↗</a></div>
+        </div>
+      </div>
     </div>
-  </div>
-</div>
+  </section>
 
+  <!-- ── PROBLEM SOLVING ───────────────────────── -->
+  <section id="problem-solving" class="light-bg">
+    <div class="section-inner">
+      <h2 class="section-title">Problem Solving<span>.</span></h2>
+      <p class="section-sub">Competitive programming profiles and milestones</p>
+      <div class="ps-wrap">
+        <div class="ps-total">
+          <div class="ps-num">450+</div>
+          <div class="ps-head">Algorithmic problems solved</div>
+          <p class="ps-text">Across Codeforces, VJudge, CSES, UVa, AtCoder, SPOJ and more, covering data structures, graphs, dynamic programming and math.</p>
+        </div>
+        <div class="ps-cards">
+          <div class="ps-card">
+            <div class="ps-top"><div class="ps-logo">CF</div><div><div class="ps-site">Codeforces</div><div class="ps-handle">@Aminul_Islam_Tayef</div></div></div>
+            <div class="ps-big">325 solved</div>
+            <div class="ps-row"><span>Rated contests</span><b>43</b></div>
+            <div class="ps-row"><span>Max rating</span><b>1001</b></div>
+            <a class="proj-link" href="https://codeforces.com/profile/Aminul_Islam_Tayef" target="_blank" rel="noopener">View profile ↗</a>
+          </div>
+          <div class="ps-card">
+            <div class="ps-top"><div class="ps-logo">VJ</div><div><div class="ps-site">VJudge</div><div class="ps-handle">@Tayef_02</div></div></div>
+            <div class="ps-big">229 solved</div>
+            <div class="ps-row"><span>Online judges</span><b>17</b></div>
+            <div class="ps-row"><span>Top judges</span><b>CF · CSES · UVa</b></div>
+            <a class="proj-link" href="https://vjudge.net/user/Tayef_02" target="_blank" rel="noopener">View profile ↗</a>
+          </div>
+          <div class="ps-card">
+            <div class="ps-top"><div class="ps-logo">🏆</div><div><div class="ps-site">Contests</div><div class="ps-handle">ICPC · IUPC · University</div></div></div>
+            <div class="ps-big">2 podiums</div>
+            <div class="ps-row"><span>ICPC Preliminary</span><b>2024 – 2026</b></div>
+            <div class="ps-row"><span>IUPC contests</span><b>8</b></div>
+            <div class="ps-row"><span>University contests</span><b>2nd &amp; 3rd</b></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ── EXPERIENCE (experience.html) ──────────── -->
-  <section id="experience" class="light-bg">
+  <section id="experience" class="alt-bg">
     <div class="section-inner">
       <h2 class="section-title">Experience<span>.</span></h2>
       <div class="timeline">
@@ -206,7 +239,7 @@
   -->
 
   <!-- ── CONTACT (contact.html) ────────────────── -->
-  <section id="contact" class="alt-bg">
+  <section id="contact" class="light-bg">
     <div class="section-inner">
       <h2 class="section-title">Contact<span>.</span></h2>
       <div class="contact-grid">

@@ -224,8 +224,8 @@ nav {
 }
 
 .photo-circle {
-  width: 250px;
-  height: 250px;
+  width: 340px;
+  height: 340px;
   border-radius: 50%;
   background: #222;
   border: 3px solid var(--orange);
@@ -803,6 +803,7 @@ footer span {
   #hero { padding: 80px 22px 56px; }
   .hero-content { flex-direction: column-reverse; gap: 36px; text-align: center; }
   .hero-btns { justify-content: center; }
+  .photo-circle { width: 240px; height: 240px; }
   .about-grid,
   .contact-grid { grid-template-columns: 1fr; }
   .skills-grid,

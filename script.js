@@ -1,3 +1,17 @@
+// ── Mobile menu ───────────────────────────────────────────────────────────
+const navToggle = document.querySelector('.nav-toggle');
+const navLinks  = document.querySelector('.nav-links');
+navToggle.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open);
+  navToggle.textContent = open ? '✕' : '☰';
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', false);
+  navToggle.textContent = '☰';
+}));
+
 // ── Contact Form (Formspree) ──────────────────────────────────────────────
 document.getElementById('fs-form').addEventListener('submit', async function (e) {
   e.preventDefault();

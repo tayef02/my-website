@@ -42,6 +42,6 @@ document.getElementById('fs-form').addEventListener('submit', async function (e)
     error.style.display = 'block';
   }
 
-  btn.textContent = '✈ Send Message';
+  btn.textContent = 'Send Message';
   btn.disabled    = false;
 });

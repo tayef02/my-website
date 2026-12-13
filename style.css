@@ -764,6 +764,10 @@ footer span {
   .proj-grid { grid-template-columns: repeat(3, 1fr); }
   .cert-grid { grid-template-columns: repeat(3, 1fr); }
   .photo-circle { width: 340px; height: 340px; }
+  .act-grid { grid-template-columns: repeat(2, 1fr); }
+  nav { padding: 18px 32px; }
+  .nav-links { gap: 16px; }
+  .nav-links a { font-size: 0.82rem; }
 }
 
 /* ── CERTIFICATES ── */
@@ -782,6 +786,15 @@ footer span {
 .cert-issuer { font-size: 0.74rem; color: #888; }
 .cert-toggle { display: block; margin: 26px auto 0; padding: 11px 24px; border-radius: 8px; border: 1.5px solid var(--orange); background: transparent; color: #b07800; font-family: inherit; font-weight: 600; font-size: 0.88rem; cursor: pointer; transition: background 0.2s; }
 .cert-toggle:hover { background: rgba(245, 166, 35, 0.12); }
+
+/* ── ACTIVITIES ── */
+.act-grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; gap: 16px; }
+.act { background: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; display: flex; flex-direction: column; border-top: 3px solid transparent; transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s; }
+.act:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); border-top-color: var(--orange); }
+.act-desc { font-size: 0.8rem; line-height: 1.6; color: var(--text-muted); flex: 1; }
+.act-period { margin-top: 12px; padding-top: 10px; border-top: 1px solid #ececE6; font-size: 0.8rem; font-weight: 600; color: #b07800; }
+a.exp-company { text-decoration: none; }
+a.exp-company:hover { text-decoration: underline; }
 
 /* ── RESPONSIVE ── */
 @media (max-width: 900px) {
@@ -817,6 +830,7 @@ footer span {
   .services-grid { grid-auto-rows: auto; }
   .skills-cards { grid-template-columns: 1fr; grid-auto-rows: auto; }
   .profile-grid { grid-template-columns: 1fr; }
+  .act-grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
   .cert-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .cert-img { height: 110px; }
 }

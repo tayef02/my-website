@@ -40,7 +40,6 @@
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#automation">Automation</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#achievements">Achievements</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -100,7 +99,398 @@
   <section id="projects" class="alt-bg">
     <div class="section-inner">
       <h2 class="section-title">Projects<span>.</span></h2>
-      <p class="section-sub">Products and tools I have built</p>
+      <p class="section-sub">Automation workflows and websites I have built</p>
+      <div class="tabs" role="tablist" aria-label="Project type">
+        <button class="tab active" type="button" role="tab" id="tab-flows" aria-controls="panel-flows" aria-selected="true">Automation Workflows</button>
+        <button class="tab" type="button" role="tab" id="tab-web" aria-controls="panel-web" aria-selected="false">Websites &amp; Apps</button>
+      </div>
+      <div class="panel" id="panel-flows" role="tabpanel" aria-labelledby="tab-flows">
+        <p class="panel-note">n8n workflows, redrawn from the original workflow files. Click one to view it full size.</p>
+        <div class="flow-grid">
+          <a class="flow" href="/assets/workflows/messenger-chatbot.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/messenger-chatbot.svg" alt="Messenger AI Chatbot workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Chatbot</div>
+              <div class="proj-title">Messenger AI Chatbot</div>
+              <p class="proj-desc">Replies to customers on Messenger from text, image and voice messages. AI agents look up product prices and save customer details to Google Sheets.</p>
+              <div class="proj-tags">n8n · OpenAI · Messenger · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow" href="/assets/workflows/ecommerce-bot.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/ecommerce-bot.svg" alt="eCommerce Order &amp; Payment Bot workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Chatbot</div>
+              <div class="proj-title">eCommerce Order &amp; Payment Bot</div>
+              <p class="proj-desc">Takes orders on Messenger, reads payment screenshots with AI, and lets the team confirm, ship and close orders from Telegram.</p>
+              <div class="proj-tags">n8n · Gemini · Supabase · Telegram</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow" href="/assets/workflows/instagram-auto-posting.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/instagram-auto-posting.svg" alt="Instagram Auto Posting System workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Social Media</div>
+              <div class="proj-title">Instagram Auto Posting System</div>
+              <p class="proj-desc">Picks the next pending post from a sheet on schedule, publishes it as an image or a reel, then marks it as published.</p>
+              <div class="proj-tags">n8n · Instagram Graph API · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow" href="/assets/workflows/cold-email.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/cold-email.svg" alt="Cold Email Campaign workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Email Marketing</div>
+              <div class="proj-title">Cold Email Campaign</div>
+              <p class="proj-desc">Reads the contact list, picks the ones not emailed yet, formats and sends each email through Gmail, then updates the status in the sheet.</p>
+              <div class="proj-tags">n8n · Gmail · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow" href="/assets/workflows/employee-management.jpg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/employee-management.jpg" alt="Employee Management System workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">Employee Management System</div>
+              <p class="proj-desc">A set of 20 workflows covering employees, tasks, attendance, leave requests, payroll and notices.</p>
+              <div class="proj-tags">n8n · Webhooks · Supabase</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow" href="/assets/workflows/programmer-stats.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/programmer-stats.svg" alt="Programmer Stats API workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Data</div>
+              <div class="proj-title">Programmer Stats API</div>
+              <p class="proj-desc">Collects one programmer's stats from Codeforces, LeetCode, CodeChef, AtCoder, Codewars, HackerRank and GeeksforGeeks in one response.</p>
+              <div class="proj-tags">n8n · REST APIs · JavaScript</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow" href="/assets/workflows/email-approval.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/email-approval.svg" alt="AI Email Reply with Approval workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Email</div>
+              <div class="proj-title">AI Email Reply with Approval</div>
+              <p class="proj-desc">Drafts a reply to each new email with AI, sends it to Telegram for review, then sends, cancels or rewrites it.</p>
+              <div class="proj-tags">n8n · OpenAI · Gmail · Telegram</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow" href="/assets/workflows/product-discovery.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/product-discovery.svg" alt="Product Discovery Engine workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Research</div>
+              <div class="proj-title">Product Discovery Engine</div>
+              <p class="proj-desc">Checks a keyword against Google Trends, Amazon, Meta Ads Library and Reddit, scores the result and saves the good picks.</p>
+              <div class="proj-tags">n8n · SerpApi · Supabase · Telegram</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/sales-assistant.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/sales-assistant.svg" alt="Messenger Sales Assistant workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Chatbot</div>
+              <div class="proj-title">Messenger Sales Assistant</div>
+              <p class="proj-desc">A support and sales agent that checks products, stock, delivery, policies, FAQs and payment info before it replies.</p>
+              <div class="proj-tags">n8n · Gemini · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/comment-reply.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/comment-reply.svg" alt="Facebook Comment Manager workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Social Media</div>
+              <div class="proj-title">Facebook Comment Manager</div>
+              <p class="proj-desc">Reads new page comments with AI, then replies with product details or removes the comment.</p>
+              <div class="proj-tags">n8n · Gemini · Facebook Graph API</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/order-management.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/order-management.svg" alt="WhatsApp &amp; Messenger Order Management workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">WhatsApp &amp; Messenger Order Management</div>
+              <p class="proj-desc">Handles customer chats, detects order confirmations, updates the order sheets and alerts the team on Telegram.</p>
+              <div class="proj-tags">n8n · Cohere · Telegram · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/order-support.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/order-support.svg" alt="Order Support Automation workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Customer Support</div>
+              <div class="proj-title">Order Support Automation</div>
+              <p class="proj-desc">Finds the order ID and request in a group message, checks the order status and passes it to the provider on Telegram and WhatsApp.</p>
+              <div class="proj-tags">n8n · OpenAI · Telegram · WhatsApp</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/instagram-chatbot.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/instagram-chatbot.svg" alt="Instagram AI Chatbot workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Chatbot</div>
+              <div class="proj-title">Instagram AI Chatbot</div>
+              <p class="proj-desc">Answers Instagram messages with AI, looks up product prices and saves customer details to Supabase.</p>
+              <div class="proj-tags">n8n · OpenAI · Supabase</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/whatsapp-chatbot.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/whatsapp-chatbot.svg" alt="WhatsApp AI Chatbot workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Chatbot</div>
+              <div class="proj-title">WhatsApp AI Chatbot</div>
+              <p class="proj-desc">An AI agent that answers WhatsApp messages from a price list and stores customer info.</p>
+              <div class="proj-tags">n8n · OpenAI · WhatsApp API</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/telegram-bot.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/telegram-bot.svg" alt="Telegram Support Bot workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Chatbot</div>
+              <div class="proj-title">Telegram Support Bot</div>
+              <p class="proj-desc">A customer support agent on Telegram that answers from a product list and collects user info.</p>
+              <div class="proj-tags">n8n · OpenAI · Telegram</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/order-alerts.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/order-alerts.svg" alt="Order Chatbot with Team Alerts workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Chatbot</div>
+              <div class="proj-title">Order Chatbot with Team Alerts</div>
+              <p class="proj-desc">Detects order related messages, alerts the team on WhatsApp and Telegram, and retries when WhatsApp fails.</p>
+              <div class="proj-tags">n8n · OpenAI · WhatsApp · Telegram</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/order-processing.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/order-processing.svg" alt="Core Order Processing workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">Core Order Processing</div>
+              <p class="proj-desc">A shared workflow that creates the order ID, saves the order and notifies the operations group on WhatsApp.</p>
+              <div class="proj-tags">n8n · Google Sheets · WhatsApp</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/order-status.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/order-status.svg" alt="Order Status &amp; Review Collection workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Customer Support</div>
+              <div class="proj-title">Order Status &amp; Review Collection</div>
+              <p class="proj-desc">Updates the order from a status message, tells the customer on WhatsApp or Messenger, and asks for a review after delivery.</p>
+              <div class="proj-tags">n8n · WhatsApp · Messenger · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/facebook-auto-post.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/facebook-auto-post.svg" alt="Facebook Auto Posting workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Social Media</div>
+              <div class="proj-title">Facebook Auto Posting</div>
+              <p class="proj-desc">Publishes the next post from a sheet to a Facebook page on schedule and updates its status.</p>
+              <div class="proj-tags">n8n · Facebook Graph API · Google Drive</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/linkedin-scheduler.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/linkedin-scheduler.svg" alt="LinkedIn Post Scheduler workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Social Media</div>
+              <div class="proj-title">LinkedIn Post Scheduler</div>
+              <p class="proj-desc">Publishes posts from a Google Sheet to LinkedIn on schedule, with or without media from Google Drive.</p>
+              <div class="proj-tags">n8n · LinkedIn · Google Drive</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/linkedin-ai-content.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/linkedin-ai-content.svg" alt="LinkedIn AI Content Engine workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Social Media</div>
+              <div class="proj-title">LinkedIn AI Content Engine</div>
+              <p class="proj-desc">Finds a trending topic every morning, writes a post with Gemini, publishes it to LinkedIn and logs it.</p>
+              <div class="proj-tags">n8n · Gemini · LinkedIn</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/youtube-analyzer.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/youtube-analyzer.svg" alt="YouTube Video Analyzer workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">AI Agent</div>
+              <div class="proj-title">YouTube Video Analyzer</div>
+              <p class="proj-desc">Takes a YouTube link, collects the transcript and video details, and writes a full summary and analysis.</p>
+              <div class="proj-tags">n8n · OpenAI · JavaScript</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/phishing-checker.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/phishing-checker.svg" alt="Email Phishing Checker workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Security</div>
+              <div class="proj-title">Email Phishing Checker</div>
+              <p class="proj-desc">Checks each new email with VirusTotal and AI, scores the risk, labels suspicious ones and alerts Slack.</p>
+              <div class="proj-tags">n8n · VirusTotal · Gmail · Slack</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/course-invite.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/course-invite.svg" alt="Student Auto Invite workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Email</div>
+              <div class="proj-title">Student Auto Invite</div>
+              <p class="proj-desc">Checks if a student is eligible, creates their n8n account and emails the invite link.</p>
+              <div class="proj-tags">n8n · Supabase · Gmail</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/facebook-leads.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/facebook-leads.svg" alt="Facebook Page Lead Finder workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Lead Generation</div>
+              <div class="proj-title">Facebook Page Lead Finder</div>
+              <p class="proj-desc">Collects leads from Facebook pages based on a form input and sends the results to Telegram.</p>
+              <div class="proj-tags">n8n · HTTP API · Telegram</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/google-leads.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/google-leads.svg" alt="Google Search Lead Finder workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Lead Generation</div>
+              <div class="proj-title">Google Search Lead Finder</div>
+              <p class="proj-desc">Searches Google from a form input and turns the results into a clean lead list.</p>
+              <div class="proj-tags">n8n · HTTP API · JavaScript</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/marketplace-scraper.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/marketplace-scraper.svg" alt="Facebook Marketplace Scraper workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Lead Generation</div>
+              <div class="proj-title">Facebook Marketplace Scraper</div>
+              <p class="proj-desc">Runs a Marketplace search from a form and saves the listings to Google Sheets.</p>
+              <div class="proj-tags">n8n · Apify · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/job-search.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/job-search.svg" alt="Google Job Search workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Data</div>
+              <div class="proj-title">Google Job Search</div>
+              <p class="proj-desc">Searches Google for jobs through Apify and splits the results into separate items.</p>
+              <div class="proj-tags">n8n · Apify</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/attendance-checkout.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/attendance-checkout.svg" alt="Attendance Checkout workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">Attendance Checkout</div>
+              <p class="proj-desc">Finds the employee's check-in row, records the checkout and returns the result to the app.</p>
+              <div class="proj-tags">n8n · Webhooks · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/leave-approval.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/leave-approval.svg" alt="Leave Approval workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">Leave Approval</div>
+              <p class="proj-desc">Updates the leave status and emails the employee whether it was approved or rejected.</p>
+              <div class="proj-tags">n8n · Gmail · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/task-update.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/task-update.svg" alt="Daily Task Update workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">Daily Task Update</div>
+              <p class="proj-desc">Saves an employee's daily progress and updates the task status in the database.</p>
+              <div class="proj-tags">n8n · Webhooks · Supabase</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/overdue-alert.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/overdue-alert.svg" alt="Overdue Task Alert workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">Overdue Task Alert</div>
+              <p class="proj-desc">Checks the task list every morning and emails an alert for overdue tasks.</p>
+              <div class="proj-tags">n8n · Gmail · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/daily-report.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/daily-report.svg" alt="Daily Team Report workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Reporting</div>
+              <div class="proj-title">Daily Team Report</div>
+              <p class="proj-desc">Builds a report from attendance and tasks every night and sends it by email.</p>
+              <div class="proj-tags">n8n · Gmail · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/weekly-report.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/weekly-report.svg" alt="Weekly Team Report workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Reporting</div>
+              <div class="proj-title">Weekly Team Report</div>
+              <p class="proj-desc">Combines attendance, tasks and leave requests into one weekly email report.</p>
+              <div class="proj-tags">n8n · Gmail · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/employee-login.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/employee-login.svg" alt="Employee Login workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Management System</div>
+              <div class="proj-title">Employee Login</div>
+              <p class="proj-desc">Looks up the employee in Supabase, verifies the login and responds to the app.</p>
+              <div class="proj-tags">n8n · Webhooks · Supabase</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/pdf-extraction.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/pdf-extraction.svg" alt="Scanned PDF to Google Sheets workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Documents</div>
+              <div class="proj-title">Scanned PDF to Google Sheets</div>
+              <p class="proj-desc">Watches a folder for scanned delivery logs, reads them with OCR, and saves the extracted rows to a sheet.</p>
+              <div class="proj-tags">n8n · OCR · OpenAI · Google Drive</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/pitch-deck.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/pitch-deck.svg" alt="Pitch Deck Generator workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Documents</div>
+              <div class="proj-title">Pitch Deck Generator</div>
+              <p class="proj-desc">Finds related content in a vector database, writes the slides with AI and returns a PowerPoint file.</p>
+              <div class="proj-tags">n8n · Pinecone · LLM APIs</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+          <a class="flow flow-more" href="/assets/workflows/file-sync.svg" target="_blank" rel="noopener">
+            <div class="flow-img"><img src="/assets/workflows/file-sync.svg" alt="File to Sheet Sync workflow in n8n" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-label">Data</div>
+              <div class="proj-title">File to Sheet Sync</div>
+              <p class="proj-desc">Reads new files from Google Drive and adds or updates their rows in the right Google Sheet.</p>
+              <div class="proj-tags">n8n · Google Drive · Google Sheets</div>
+              <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
+            </div>
+          </a>
+        </div>
+        <button class="cert-toggle" type="button" aria-expanded="false" data-grid=".flow-grid">Show all 38 workflows</button>
+      </div>
+      <div class="panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web" hidden>
       <div class="proj-grid">
         <div class="proj-card">
           <div class="proj-thumb"><img src="/assets/mu-cafe.jpg" alt="MU Cafe food ordering website" style="object-position:left top"></div>
@@ -153,61 +543,12 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ── AUTOMATION ────────────────────────────── -->
-  <section id="automation" class="light-bg">
-    <div class="section-inner">
-      <h2 class="section-title">Automation Workflows<span>.</span></h2>
-      <p class="section-sub">n8n workflows I have built. Diagrams are redrawn from the original workflow files; click one to view it full size.</p>
-      <div class="flow-grid">
-        <a class="flow" href="/assets/workflows/messenger-chatbot.svg" target="_blank" rel="noopener">
-          <div class="flow-img"><img src="/assets/workflows/messenger-chatbot.svg" alt="Messenger AI Chatbot workflow in n8n" loading="lazy"></div>
-          <div class="proj-body">
-            <div class="proj-label">Chatbot</div>
-            <div class="proj-title">Messenger AI Chatbot</div>
-            <p class="proj-desc">Replies to customers on Messenger from text, image and voice messages. AI agents look up product prices and save customer details to Google Sheets.</p>
-            <div class="proj-tags">n8n · OpenAI · Messenger · Google Sheets</div>
-            <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
-          </div>
-        </a>
-        <a class="flow" href="/assets/workflows/instagram-auto-posting.svg" target="_blank" rel="noopener">
-          <div class="flow-img"><img src="/assets/workflows/instagram-auto-posting.svg" alt="Instagram Auto Posting System workflow in n8n" loading="lazy"></div>
-          <div class="proj-body">
-            <div class="proj-label">Social Media</div>
-            <div class="proj-title">Instagram Auto Posting System</div>
-            <p class="proj-desc">Picks the next pending post from a sheet on schedule, publishes it as an image or a reel, then marks it as published.</p>
-            <div class="proj-tags">n8n · Instagram Graph API · Google Sheets</div>
-            <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
-          </div>
-        </a>
-        <a class="flow" href="/assets/workflows/cold-email.svg" target="_blank" rel="noopener">
-          <div class="flow-img"><img src="/assets/workflows/cold-email.svg" alt="Cold Email Campaign workflow in n8n" loading="lazy"></div>
-          <div class="proj-body">
-            <div class="proj-label">Email Marketing</div>
-            <div class="proj-title">Cold Email Campaign</div>
-            <p class="proj-desc">Reads the contact list, picks the ones not emailed yet, formats and sends each email through Gmail, then updates the status in the sheet.</p>
-            <div class="proj-tags">n8n · Gmail · Google Sheets</div>
-            <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
-          </div>
-        </a>
-        <a class="flow" href="/assets/workflows/employee-management.jpg" target="_blank" rel="noopener">
-          <div class="flow-img"><img src="/assets/workflows/employee-management.jpg" alt="Employee Management System workflow in n8n" loading="lazy"></div>
-          <div class="proj-body">
-            <div class="proj-label">Management System</div>
-            <div class="proj-title">Employee Management System</div>
-            <p class="proj-desc">A set of 20 workflows covering employees, tasks, attendance, leave requests, payroll and notices.</p>
-            <div class="proj-tags">n8n · Webhooks · Supabase</div>
-            <div class="proj-foot"><span class="proj-link">View workflow ↗</span></div>
-          </div>
-        </a>
       </div>
     </div>
   </section>
 
   <!-- ── EXPERIENCE (experience.html) ──────────── -->
-  <section id="experience" class="alt-bg">
+  <section id="experience" class="light-bg">
     <div class="section-inner">
       <h2 class="section-title">Experience<span>.</span></h2>
       <div class="timeline">
@@ -232,7 +573,7 @@
   </section>
 
   <!-- ── ACHIEVEMENTS ──────────────────────────── -->
-  <section id="achievements" class="light-bg">
+  <section id="achievements" class="alt-bg">
     <div class="section-inner">
       <h2 class="section-title">Achievements<span>.</span></h2>
       <p class="section-sub">Competitive programming results and contests</p>
@@ -277,7 +618,7 @@
   </section>
 
   <!-- ── SKILLS (skills.html) ───────────────────── -->
-  <section id="skills" class="alt-bg">
+  <section id="skills" class="light-bg">
     <div class="section-inner">
       <h2 class="section-title">Skills<span>.</span></h2>
       <div class="skills-cards">
@@ -290,7 +631,7 @@
   </section>
 
   <!-- ── CERTIFICATES ──────────────────────────── -->
-  <section id="certificates" class="light-bg">
+  <section id="certificates" class="alt-bg">
     <div class="section-inner">
       <h2 class="section-title">Certificates<span>.</span></h2>
       <p class="section-sub">Achievements, contests, volunteering and courses. Click a certificate to view it full size.</p>
@@ -356,12 +697,12 @@
           <div class="cert-body"><div class="cert-kind">Course Completion</div><div class="cert-title">Run Your First Project with PHP</div><div class="cert-issuer">Ostad</div></div>
         </a>
       </div>
-      <button class="cert-toggle" type="button" aria-expanded="false">Show all 15 certificates</button>
+      <button class="cert-toggle" type="button" aria-expanded="false" data-grid=".cert-grid">Show all 15 certificates</button>
     </div>
   </section>
 
   <!-- ── ACTIVITIES ────────────────────────────── -->
-  <section id="activities" class="alt-bg">
+  <section id="activities" class="light-bg">
     <div class="section-inner">
       <h2 class="section-title">Activities<span>.</span></h2>
       <p class="section-sub">Leadership, research, campus ambassador roles and volunteering</p>
@@ -411,7 +752,7 @@
   </section>
 
   <!-- ── SERVICES (services.html) ──────────────── -->
-  <section id="services" class="light-bg">
+  <section id="services" class="alt-bg">
     <div class="section-inner">
       <h2 class="section-title">What I Do<span>.</span></h2>
       <p class="do-line">I build AI agents and n8n workflow automation, develop websites, and teach hands-on AI automation.</p>
@@ -449,7 +790,7 @@
   -->
 
   <!-- ── CONTACT (contact.html) ────────────────── -->
-  <section id="contact" class="alt-bg">
+  <section id="contact" class="light-bg">
     <div class="section-inner">
       <h2 class="section-title">Contact<span>.</span></h2>
       <div class="contact-grid">

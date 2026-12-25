@@ -791,6 +791,13 @@ footer span {
 .flow-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .flow { background: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; text-decoration: none; transition: box-shadow 0.3s, transform 0.3s; }
 .flow:hover { box-shadow: var(--shadow-hover); transform: translateY(-4px); }
+.flow-more { display: none; }
+.flow-grid.show-all .flow-more { display: flex; }
+.tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.tab { padding: 11px 22px; border-radius: 8px; border: 1.5px solid var(--orange); background: transparent; color: #b07800; font-family: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.tab:hover { background: rgba(245, 166, 35, 0.12); }
+.tab.active { background: var(--orange); color: #111; }
+.panel-note { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 16px; }
 .flow-img { aspect-ratio: 1.9; background: #f8f8f5; border-bottom: 1px solid #ececE6; }
 .flow-img img { width: 100%; height: 100%; object-fit: cover; object-position: left top; display: block; }
 
@@ -870,4 +877,11 @@ a.exp-company:hover { text-decoration: underline; }
   .exp-header { flex-wrap: wrap; }
   .exp-title { flex: 1; }
   .exp-company { flex-basis: 100%; }
+}
+/* keep headings clear of the fixed menu */
+html { scroll-padding-top: 24px; }
+@media (max-width: 900px) {
+  html { scroll-padding-top: 42px; }
+  .tabs { flex-wrap: nowrap; gap: 8px; }
+  .tab { flex: 1; padding: 11px 8px; font-size: 0.84rem; }
 }
